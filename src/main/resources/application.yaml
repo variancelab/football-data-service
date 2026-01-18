@@ -1,3 +1,12 @@
 spring:
   application:
     name: football-data-service
+
+app:
+  rest-client-settings:
+    connection-request-timeout: 500ms
+    http-headers:
+      User-Agent: Mozilla/5.0 (compatible; football-data-service/0.0.1-SNAPSHOT)
+    retry-settings:
+      max-attempts: 3
+      wait-duration: 100ms
